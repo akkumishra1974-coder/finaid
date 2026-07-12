@@ -2,7 +2,7 @@
 
 > A Gemini-powered AI app that analyzes spending, predicts budgets, and suggests smart investments — built specifically for students.
 
-🌐 **Live Demo:** 
+🌐 **Live Demo:** https://finaid-teal.vercel.app/
 ## 🚀 Inspiration
 
 Every student knows the feeling — checking your bank account mid-month and feeling your heart drop. Financial tools are built for salaried professionals, not students managing pocket money and mess bills.  
