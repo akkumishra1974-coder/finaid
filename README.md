@@ -1,22 +1,19 @@
-# 💰 FinWise — AI Financial Advisor for Students
+# 💰 FINAID — AI-Driven Financial Advisor for Students
 
 > A Gemini-powered AI app that analyzes spending, predicts budgets, and suggests smart investments — built specifically for students.
 
-🌐 **Live Demo:** https://finwise-1nnfbr0lf-arnavwarale27-bots-projects.vercel.app/
-
----
-
+🌐 **Live Demo:** 
 ## 🚀 Inspiration
 
 Every student knows the feeling — checking your bank account mid-month and feeling your heart drop. Financial tools are built for salaried professionals, not students managing pocket money and mess bills.  
 
-We built **FinWise** because we needed it ourselves.
+We built **FINAID** because we needed it ourselves.
 
 ---
 
 ## 💡 What It Does
 
-FinWise is a **Google Gemini-powered AI financial advisor** designed exclusively for students.
+FINAID is a **Google Gemini-powered AI financial advisor** designed exclusively for students.
 
 It helps users:
 - Understand where their money goes  
@@ -73,19 +70,6 @@ It helps users:
 
 ---
 
-### 🤖 FinBot Chat *(Powered by Gemini)*
-- Ask real questions like:
-  - “Can I afford a Goa trip?”  
-  - “Should I buy a new phone?”  
-- Uses your actual financial data  
-
----
-
-### 🧾 Receipt Scanner *(Gemini Vision)*
-- Upload receipt images  
-- Automatically extracts and logs expenses  
-
----
 
 ### 🔥 Time Machine (WOW Feature)
 - Visualizes your financial future  
@@ -111,16 +95,16 @@ Gemini is used across multiple features:
 
 ---
 
-## 🤖 Gemini Integration (Hackathon Highlight)
+## 🤖 Gemini Integration 
 
-FinWise uses **Google Gemini as the core intelligence layer**, not just a chatbot.
+FINAID uses **Google Gemini as the core intelligence layer**, not just a chatbot.
 
 - Processes real financial data  
 - Generates personalized financial advice  
 - Powers multiple independent AI features  
 - Enables context-aware, dynamic responses  
 
-This makes FinWise a true **AI-first application**.
+This makes FINAID a true **AI-first application**.
 
 ---
 
@@ -135,13 +119,6 @@ Managing Gemini API rate limits while keeping multiple AI features responsive si
 
 ---
 
-## 🏆 Accomplishments
-
-- Built a fully functional AI-powered finance app in hackathon time  
-- Designed a unique **Time Machine** feature  
-- Created a product genuinely useful for students  
-
----
 
 ## 📚 What We Learned
 
